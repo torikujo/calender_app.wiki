@@ -18,5 +18,5 @@ Welcome to the calender_app wiki!
 ## back end
 * heroku
 ## DB
-ユーザー名: strong
-会社の予定表
+* ユーザー名: strong
+* 会社の予定表

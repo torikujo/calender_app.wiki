@@ -22,9 +22,9 @@ Welcome to the calender_app wiki!
 | ---- | ---- | ---- |
 |  user_name  |  string  |  ユーザーの名前  |
 |  user_id  |  int  |  ユーザーのid番号  |
-* ユーザー名(user_name): strig
+* ユーザー名(user_name): str
 * ユーザーid(user_id): int
 * password(user_pass): int(桁数の制限はある）
-* 予定名:string
-* 予定名（省略）:string
-* 
+* 予定名:str
+* 予定名（省略）:str
+* 予定詳細: any(文字数制限:100文字＝200byte）

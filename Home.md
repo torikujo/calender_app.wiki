@@ -16,5 +16,7 @@ Welcome to the calender_app wiki!
 ![Calender App予定表](https://user-images.githubusercontent.com/63802986/86539563-8d6c9a00-bf38-11ea-831a-e9490131dae6.png)
 
 ## back end
-* 
+* heroku
 ## DB
+ユーザー名: strong
+会社の予定表

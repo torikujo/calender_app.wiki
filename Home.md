@@ -18,5 +18,9 @@ Welcome to the calender_app wiki!
 ## back end
 * heroku
 ## DB
-* ユーザー名: strong
-* 会社の予定表
+* ユーザー名: strig
+* ユーザーid: int
+* password: int(桁数の制限はある）
+* 予定名:string
+* 予定名（省略）:string
+* 

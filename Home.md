@@ -28,3 +28,5 @@ Welcome to the calender_app wiki!
 * 予定名:str
 * 予定名（省略）:str
 * 予定詳細: any(文字数制限:100文字＝200byte）
+* 年月日: datetime
+* 曜日: str

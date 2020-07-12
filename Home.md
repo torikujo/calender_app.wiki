@@ -20,15 +20,15 @@ Welcome to the calender_app wiki!
 ## DB
 |  name  |  型  |　説明　|
 | ---- | ---- | ---- |
-|  user_name  |  string  |  ユーザーの名前  |
+|  user_name  |  str  |  ユーザーの名前  |
 |  user_id  |  int  |  ユーザーのid番号  |
-* ユーザー名(user_name): str
-* ユーザーid(user_id): int
-* password(user_pass): int(桁数の制限はある）
-* 予定名:str
-* 予定名（省略）:str
-* 予定詳細: any(文字数制限:100文字＝200byte）
-* 年月日: datetime
-* 年月日(予定作成用) (created_at): datetime
-* 曜日: str
-* 曜日(予定作成用): str
+|  user_pass |  int  |  ユーザーのパスワード（要：桁数制限）  |
+|  create_title  |  str  |  予定名  |
+|  create_omit  |  str  |  予定名の省略名称（要：文字数制限）  |
+|  create_main  |  any  |  予定の詳細（文字数制限200byte＝100文字）  |
+|  create_tag  |  str  |  予定のタグ  |
+|  create_date  |  datetime  |  予定の年月日  |
+|  create_week  |  str  |  予定の曜日  |
+|  calendar_date  |  datetime  |  カレンダーの年月日  |
+|  calendar_week  |  str  |  カレンダーの曜日  |
+|  calendar_month  |  datetime  |  カレンダーの月（ページ切り替え用）  |
